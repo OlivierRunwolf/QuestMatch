@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: |cff66ff66Quest Match|r
+## Notes: Adds a green (1) after quest links in chat when that quest is also in your quest log.
+## Author: Olivier
+## Version: 1.0
+
+QuestMatch.lua
