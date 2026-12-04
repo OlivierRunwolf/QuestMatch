@@ -3,5 +3,6 @@
 ## Notes: Adds a green (1) after quest links in chat when that quest is also in your quest log.
 ## Author: Olivier
 ## Version: 1.0
+## X-Curse-Project-ID: 1851295
 
 QuestMatch.lua
